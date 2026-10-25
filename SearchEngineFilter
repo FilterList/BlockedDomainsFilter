@@ -1,43 +1,20 @@
 ! Title: BlockedDomainsFilter/SearchEngineFilter
 ! Expires: 12 hours
-! Removes from google 'All' searches
-google.com##div[selected=""]:has-text(/all/i):upward(div[id="main"]) div[data-async-context^="query"] a[href*='nanoclaw.net']:upward(div):upward(div):upward(div):upward(div):upward(div)
-google.com##div[selected=""]:has-text(/all/i):upward(div[id="main"]) div[data-async-context^="query"] a[href*='equalizerapo.dev']:upward(div):upward(div):upward(div):upward(div):upward(div)
-google.com##div[selected=""]:has-text(/all/i):upward(div[id="main"]) div[data-async-context^="query"] a[href*='equalizerapo.com']:upward(div):upward(div):upward(div):upward(div):upward(div)
-google.com##div[selected=""]:has-text(/all/i):upward(div[id="main"]) div[data-async-context^="query"] a[href*='peaceequalizer.com']:upward(div):upward(div):upward(div):upward(div):upward(div)
-google.com##div[selected=""]:has-text(/all/i):upward(div[id="main"]) div[data-async-context^="query"] a[href*='collectiveshout.org']:upward(div):upward(div):upward(div):upward(div):upward(div)
-google.com##div[selected=""]:has-text(/all/i):upward(div[id="main"]) div[data-async-context^="query"] a[href*='betterwayelectronics.com.au']:upward(div):upward(div):upward(div):upward(div):upward(div)
-
-! Removes from google 'Images' searches
-google.com##div[selected=""]:has-text(/images/i):upward(div[id="main"])  a[href*='\/nanoclaw.net']:upward(div):upward(div)
-google.com##div[selected=""]:has-text(/images/i):upward(div[id="main"])  a[href*='\/equalizerapo.dev']:upward(div):upward(div)
-google.com##div[selected=""]:has-text(/images/i):upward(div[id="main"])  a[href*='\/equalizerapo.com']:upward(div):upward(div)
-google.com##div[selected=""]:has-text(/images/i):upward(div[id="main"])  a[href*='peaceequalizer.com']:upward(div):upward(div)
-google.com##div[selected=""]:has-text(/images/i):upward(div[id="main"])  a[href*='\/collective-shout']:upward(div):upward(div)
-google.com##div[selected=""]:has-text(/images/i):upward(div[id="main"])  a[href*='\/collectiveshout']:upward(div):upward(div)
-google.com##div[selected=""]:has-text(/images/i):upward(div[id="main"])  a[href*='\/collective.shout']:upward(div):upward(div)
-google.com##div[selected=""]:has-text(/images/i):upward(div[id="main"])  a[href*='collectiveshout.org']:upward(div):upward(div)
-google.com##div[selected=""]:has-text(/images/i):upward(div[id="main"])  a[href*='betterwayelectronics.com.au']:upward(div):upward(div)
-
-! Removes from google 'All' searches
-google.com##div[selected=""]:has-text(/all/i):upward(div[id="main"]) div[data-async-context^="query"] a[href*='\/nanoclaw.net']:upward(div):upward(div):upward(div):upward(div):upward(div):upward(div)
-google.com##div[selected=""]:has-text(/all/i):upward(div[id="main"]) div[data-async-context^="query"] a[href*='\/equalizerapo.dev']:upward(div):upward(div):upward(div):upward(div):upward(div):upward(div)
-google.com##div[selected=""]:has-text(/all/i):upward(div[id="main"]) div[data-async-context^="query"] a[href*='\/equalizerapo.com']:upward(div):upward(div):upward(div):upward(div):upward(div):upward(div)
-google.com##div[selected=""]:has-text(/all/i):upward(div[id="main"]) div[data-async-context^="query"] a[href*='\/peaceequalizer.com']:upward(div):upward(div):upward(div):upward(div):upward(div):upward(div)
-google.com##div[selected=""]:has-text(/all/i):upward(div[id="main"]) div[data-async-context^="query"] a[href*='\/collective-shout']:upward(div):upward(div):upward(div):upward(div):upward(div):upward(div)
-google.com##div[selected=""]:has-text(/all/i):upward(div[id="main"]) div[data-async-context^="query"] a[href*='\/collectiveshout']:upward(div):upward(div):upward(div):upward(div):upward(div):upward(div)
-google.com##div[selected=""]:has-text(/all/i):upward(div[id="main"]) div[data-async-context^="query"] a[href*='\/collective.shout']:upward(div):upward(div):upward(div):upward(div):upward(div):upward(div)
-
-! Removes from google 'Videos' in 'All' Section
-google.com##[data-curl*='youtube.com']:has-text('/collective shout/i')
-google.com##[href*='instagram.com']:has-text('/collective.shout/i'):upward(div):upward(div)
-google.com##[href*='facebook.com']:has-text('/collective shout/i'):upward(div):upward(div)
-
-! Removes form 'Videos' section
-google.com##[href*='collective.shout']:upward(div):upward(div):upward(div):upward(div)
-google.com##[href*='collectiveshout']:upward(div):upward(div):upward(div):upward(div)
-google.com##[href*='x']:has-text('/collectiveshout/i'):upward(div):upward(div):upward(div):upward(div)
-google.com##[href*='twitter']:has-text('/collectiveshout/i'):upward(div):upward(div):upward(div):upward(div)
-google.com##[href*='instagram']:has-text('/collective.shout/i'):upward(div):upward(div):upward(div):upward(div)
-google.com##[href*='instagram']:has-text('/collective.shout/i'):upward(div):upward(div):upward(div):upward(div)
-google.com##[href*='facebook']:has-text('/collectiveshout/i'):upward(div):upward(div):upward(div):upward(div)
+! has-text
+google.*##[data-rpos] span:has-text(/(collective.?shout|collective-shout|collective_shout|collective shout)/i):upward([data-rpos="0"])
+google.*##[data-rpos] > div  > [data-snc]:has-text(/(collective.?shout|collective-shout|collective_shout|collective shout)/i)
+google.*##[data-rpos] > div a > div:has-text(/(collective.?shout|collective-shout|collective_shout|collective shout)/i):upward([jsaction]):upward(div)
+google.*##[data-hveid] > [data-hveid] > div [aria-level]:has-text(/(collective.?shout|collective-shout|collective_shout|collective shout)/i):upward([data-hveid])
+google.*##[data-rpos] > g-section-with-header > div [role="listitem"]:has-text(/(collective.?shout|collective-shout|collective_shout|collective shout)/i)
+google.*##[data-rpos] > div[jsname] div[id]:has-text(/(collective.?shout|collective-shout|collective_shout|collective shout)/i)
+google.*##[aria-setsize] > [jsslot]:has-text(/(collective.?shout|collective-shout|collective_shout|collective shout)/i)
+google.*##[data-ved] > div > div span:has-text(/(collective.?shout|collective-shout|collective_shout|collective shout)/i):upward(a)
+google.*##[data-rpos] [aria-level]:has-text(/(collective.?shout|collective-shout|collective_shout|collective shout)/i):upward([data-ved])
+google.*##[data-docid] > div:has-text(/(collective.?shout|collective-shout|collective_shout|collective shout)/i):upward([data-docid]):upward(div)
+! matches-attr
+google.*##[data-rpos] > div a:matches-attr(href="/(nanoclaw.net|equalizerapo.dev|equalizerapo.com|peaceequalizer.com|betterwayelectronics.com.au|collectiveshout.org|collective.?shout|collective-shout)/i"):upward([data-ni])
+google.*##[data-rpos] > div a:matches-attr(href="/(nanoclaw.net|equalizerapo.dev|equalizerapo.com|peaceequalizer.com|betterwayelectronics.com.au|collectiveshout.org|collective.?shout|collective-shout)/i"):upward(div[data-kpid])
+google.*##[data-rpos] > div a:matches-attr(href="/(nanoclaw.net|equalizerapo.dev|equalizerapo.com|peaceequalizer.com|betterwayelectronics.com.au|collectiveshout.org|collective.?shout|collective-shout)/i"):upward([jsname]):upward(div)
+google.*##[data-hveid] > [data-hveid] > div [data-attrid] > a:matches-attr(href="/(nanoclaw.net|equalizerapo.dev|equalizerapo.com|peaceequalizer.com|betterwayelectronics.com.au|collectiveshout.org|collective.?shout|collective-shout)/i"):upward([jsname])
+google.*##[data-docid] > div a:matches-attr(href="/(nanoclaw.net|equalizerapo.dev|equalizerapo.com|peaceequalizer.com|betterwayelectronics.com.au|collectiveshout.org|collective.?shout|collective-shout)/i"):upward([jsname]):upward([data-docid]):upward(div)
+google.*##[jsaction*=trigger] a:matches-attr(href="/(nanoclaw.net|equalizerapo.dev|equalizerapo.com|peaceequalizer.com|betterwayelectronics.com.au|collectiveshout.org|collective.?shout|collective-shout|UCyMtj0v6uN0VxKP7IW-MFZg)/i"):upward(div):upward(div):upward(div):upward(div)
